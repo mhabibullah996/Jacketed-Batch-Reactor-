@@ -3,8 +3,8 @@
 **CHE-226 Programming and Data Science for Chemical Engineers: semester project**
 **Ontology unit:** KA-08 / KU-08.03 Non-Isothermal Reactor Operation (supporting: KU-08.01, KU-10.02, KU-06.06, KU-01.08)
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/mhabibullah996/Jacked-Batch-Reactor-/main?urlpath=notebooks%2FReactor_Safety_Presentation.ipynb)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mhabibullah996/Jacked-Batch-Reactor-/blob/main/Reactor_Safety_Presentation.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/mhabibullah996/Jacketed-Batch-Reactor-/main?urlpath=notebooks%2FReactor_Safety_Presentation.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mhabibullah996/Jacketed-Batch-Reactor-/blob/main/Reactor_Safety_Presentation.ipynb)
 
 ## What the project does
 
@@ -46,7 +46,7 @@ The code runs top to bottom without errors, either as the notebook or as the `.p
 
 **Option 3: on your own computer.**
 ```bash
-git clone https://github.com/mhabibullah996/Jacked-Batch-Reactor-.git
+git clone https://github.com/mhabibullah996/Jacketed-Batch-Reactor-.git
 cd Jacked-Batch-Reactor-
 pip install -r requirements.txt
 
