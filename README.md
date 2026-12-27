@@ -80,7 +80,7 @@ Jacked-Batch-Reactor-/
 │   └── s8_predict.py
 └── data/                                created when the code runs
     ├── sweep_results.csv                99 grid runs (Section 5)
-    └── ml_dataset.csv                   500 random runs used to train k-NN (Section 6)
+    └── ml_dataset.csv                   500 random runs used to train & test k-NN (Section 6)
 ```
 
 Each section file starts with `from <previous section> import *`, so it can use the variables, functions and results of the sections before it. Running any section file on its own first runs every earlier section.
